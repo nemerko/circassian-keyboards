@@ -1,0 +1,24 @@
+# Varsayılan: metin dosyaları depoda LF olarak saklanır.
+* text=auto
+
+# Kurulum talimatı Windows Not Defteri'nde açılıyor; çalışma kopyasında CRLF olsun.
+*.txt   text eol=crlf
+
+*.md    text eol=lf
+*.cff   text eol=lf
+*.json  text eol=lf
+
+# MSKLC kaynak dosyası UTF-16'dır. Git satır sonu ya da kodlama dönüşümü
+# uygularsa MSKLC dosyayı açamaz. Asla metin olarak işlenmemeli.
+*.klc   binary
+
+# İkili dosyalar
+*.msi   binary
+*.dll   binary
+*.exe   binary
+*.zip   binary
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.pdf   binary
+*.icns  binary

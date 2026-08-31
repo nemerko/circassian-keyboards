@@ -1,0 +1,13 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "title": "Adyghe & Kabardian (ady, kbd) Keyboards",
+  "version": "1.2.1",
+  "description": "Cyrillic keyboard layout for the Northwest Caucasian languages Adyghe (ady) and Kabardian (kbd). Its distinguishing feature is that the palochka characters (Ӏ U+04C0, ӏ U+04CF) — absent from the standard Russian keyboard and from Windows code page 1251 — can be typed with their correct Unicode code points. This release is for Windows; a macOS build is in preparation.",
+  "creators": [
+    { "name": "Nemlioğlu, M. Uğur", "orcid": "0000-0002-1969-2356" }
+  ],
+  "keywords": ["Adyghe","Kabardian","Circassian","keyboard layout","palochka","Unicode","endangered languages","language technology"]
+}

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Adyghe & Kabardian (ady, kbd) Keyboards"
+message: "Bu yazılımı kullanırsanız lütfen aşağıdaki gibi atıf verin."
+type: software
+authors:
+  - family-names: "Nemlioğlu"
+    given-names: "M. Uğur"
+    orcid: "https://orcid.org/0000-0002-1969-2356"
+repository-code: "https://github.com/nemerko/circassian-keyboards"
+url: "https://www.nemerko.org/"
+abstract: >-
+  Kuzeybatı Kafkas dillerinden Adıgece ve Kabartayca için Kiril tabanlı klavye düzeni.
+  Düzenin ayırt edici özelliği, standart Rus klavyesinde ve Windows-1251 kod sayfasında
+  bulunmayan paloçka karakterlerinin (Ӏ U+04C0, ӏ U+04CF) doğru kod noktalarıyla
+  üretilebilmesidir. Bu sürüm Windows içindir; macOS sürümü hazırlanmaktadır.
+keywords:
+  - Adyghe
+  - Kabardian
+  - Circassian
+  - keyboard layout
+  - palochka
+  - Unicode
+  - endangered languages
+  - language technology
+license: CC-BY-4.0
+version: 1.2.1
+date-released: 2026-08-22
