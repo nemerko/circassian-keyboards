@@ -6,6 +6,13 @@ authors:
   - family-names: "Nemlioğlu"
     given-names: "M. Uğur"
     orcid: "https://orcid.org/0000-0002-1969-2356"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.22216981
+    description: "Concept DOI - resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.22216982
+    description: "Version 1.2.1"
 repository-code: "https://github.com/nemerko/circassian-keyboards"
 url: "https://www.nemerko.org/"
 abstract: >-

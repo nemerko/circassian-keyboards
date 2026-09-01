@@ -4,6 +4,8 @@
 
 **Cyrillic keyboard layout for Adyghe (`ady`) and Kabardian (`kbd`).**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22216981.svg)](https://doi.org/10.5281/zenodo.22216981)
+
 Current version: **1.2.1** (22 August 2026) — Windows
 
 A macOS build is in preparation; see [macOS](#macos).
@@ -203,8 +205,14 @@ Bug reports and suggestions are welcome as issues. The following are especially 
 
 ## Citation
 
-If you use this layout in academic work, please cite it using the metadata in
-[CITATION.cff](CITATION.cff).
+This release is archived on Zenodo and has a DOI:
+
+- **Concept DOI** — always resolves to the latest version:
+  [10.5281/zenodo.22216981](https://doi.org/10.5281/zenodo.22216981)
+- **Version 1.2.1**: [10.5281/zenodo.22216982](https://doi.org/10.5281/zenodo.22216982)
+
+Machine-readable metadata is in [CITATION.cff](CITATION.cff); GitHub's
+"Cite this repository" button reads it.
 
 ## Licence
 

@@ -4,6 +4,8 @@
 
 **Adıgece (`ady`) ve Kabartayca (`kbd`) için Kiril tabanlı klavye düzeni.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22216981.svg)](https://doi.org/10.5281/zenodo.22216981)
+
 Güncel sürüm: **1.2.1** (22 Ağustos 2026) — Windows
 
 macOS sürümü hazırlanmaktadır; bkz. [macOS](#macos).
@@ -201,8 +203,14 @@ Hata bildirimi ve öneriler için issue açabilirsiniz. Özellikle şunlar yarar
 
 ## Atıf
 
-Bu düzeni akademik bir çalışmada kullanırsanız [CITATION.cff](CITATION.cff) dosyasındaki
-künyeyi kullanabilirsiniz.
+Bu sürüm Zenodo'da arşivlenmiştir ve DOI'ye sahiptir:
+
+- **Concept DOI** — hep en güncel sürüme gider:
+  [10.5281/zenodo.22216981](https://doi.org/10.5281/zenodo.22216981)
+- **Sürüm 1.2.1**: [10.5281/zenodo.22216982](https://doi.org/10.5281/zenodo.22216982)
+
+Makine okunur künye [CITATION.cff](CITATION.cff) dosyasındadır; GitHub'ın
+"Cite this repository" düğmesi onu okur.
 
 ## Lisans
 

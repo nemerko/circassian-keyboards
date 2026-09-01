@@ -11,6 +11,8 @@ Kullanıcının yazdığı karakteri ya da tuş konumunu değiştiren her madde
 
 ## [1.2.1] — 2026-08-22
 
+DOI: [10.5281/zenodo.22216982](https://doi.org/10.5281/zenodo.22216982)
+
 Bu, deponun ilk yayımlanan sürümüdür ve **Windows** içindir. Önceki sürümler yalnızca
 kişisel web sitesi üzerinden dağıtılmıştı. macOS sürümü için aşağıya bakınız.
 
